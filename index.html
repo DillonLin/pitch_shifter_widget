@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Pitch Shifter Widget</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🎵 YouTube Pitch Shifter</h1>
+            <p>Shift the pitch of YouTube videos to match your vocal range</p>
+        </header>
+
+        <div class="main-content">
+            <div class="control-panel">
+                <div class="control-group">
+                    <label for="pitchShift">Pitch Shift (Semi-tones)</label>
+                    <div class="pitch-controls">
+                        <button id="pitchDown" class="control-btn">-</button>
+                        <input type="range" id="pitchShift" min="-12" max="12" value="0" step="1">
+                        <button id="pitchUp" class="control-btn">+</button>
+                    </div>
+                    <div class="pitch-display">
+                        <span id="pitchValue">0</span> semi-tones
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <label for="tempo">Tempo (BPM)</label>
+                    <div class="tempo-controls">
+                        <button id="tempoDown" class="control-btn">-</button>
+                        <input type="range" id="tempo" min="0.5" max="2.0" value="1.0" step="0.1">
+                        <button id="tempoUp" class="control-btn">+</button>
+                    </div>
+                    <div class="tempo-display">
+                        <span id="tempoValue">1.0x</span>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <label for="volume">Volume</label>
+                    <input type="range" id="volume" min="0" max="1" value="0.8" step="0.1">
+                    <div class="volume-display">
+                        <span id="volumeValue">80%</span>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <label for="formant">Formant Preservation</label>
+                    <input type="range" id="formant" min="0" max="1" value="0.5" step="0.1">
+                    <div class="formant-display">
+                        <span id="formantValue">50%</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="status-panel">
+                <div class="status-indicator">
+                    <div id="statusDot" class="status-dot inactive"></div>
+                    <span id="statusText">Not Connected</span>
+                </div>
+                <button id="connectBtn" class="connect-btn">Connect to YouTube</button>
+            </div>
+
+            <div class="instructions">
+                <h3>How to Use:</h3>
+                <ol>
+                    <li>Go to any YouTube video</li>
+                    <li>Click "Connect to YouTube" above</li>
+                    <li>Adjust the pitch and tempo controls</li>
+                    <li>Enjoy singing along at your preferred key!</li>
+                </ol>
+                <div class="tip">
+                    <strong>Tip:</strong> Use the bookmarklet version for easier access on any YouTube page!
+                </div>
+            </div>
+        </div>
+
+        <div class="bookmarklet-section">
+            <h3>Bookmarklet (Drag to Bookmarks Bar)</h3>
+            <a id="bookmarklet" href="#" class="bookmarklet-link">🎵 Pitch Shifter</a>
+            <p>Drag this link to your bookmarks bar for quick access on any YouTube page!</p>
+        </div>
+    </div>
+
+    <script src="pitch-shifter.js"></script>
+    <script src="bookmarklet.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="64" cy="64" r="60" fill="url(#grad1)" stroke="#fff" stroke-width="4"/>
+  
+  <!-- Musical note -->
+  <path d="M45 35 L45 75 Q45 85 55 85 Q65 85 65 75 L65 35 Z" fill="#fff"/>
+  <ellipse cx="55" cy="75" rx="8" ry="6" fill="#fff"/>
+  
+  <!-- Pitch shift arrows -->
+  <path d="M80 40 L90 50 L80 60 M80 50 L90 50" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M80 68 L90 78 L80 88 M80 78 L90 78" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  
+  <!-- Frequency waves -->
+  <path d="M30 95 Q40 85 50 95 Q60 105 70 95 Q80 85 90 95" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>
